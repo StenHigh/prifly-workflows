@@ -39,12 +39,12 @@ prifly project workflows search                 # весь каталог
 prifly project workflows search review          # подстрока по имени, описанию и tags
 prifly project workflows search --category software-delivery
 prifly project workflows add aif-classic        # запись → .prifly/workflows/aif-classic
-prifly project workflows add aif-fix            # конкретный баг; 2.0.0 требует Core >= 0.13.86 и общие схемы
+prifly project workflows add aif-fix            # конкретный баг; 3.0.0 требует Core >= 0.13.90 и общие схемы
 prifly project workflows add aif-review-evidence # приёмка готового кода; >= 0.13.76
 prifly project workflows add aif-ui-ux           # UI/UX; 2.0.0 требует Core >= 0.13.86 и общие схемы
 prifly project workflows add aif-feature         # небольшая новая фича; >= 0.13.77
 prifly project workflows add openclaw-test-audit # аудит тестов; без AI Factory skills
-prifly project workflows update aif-classic     # к exact commit того же ref
+prifly project workflows update aif-classic --ref v1.58.0
 ```
 
 Другой каталог указывается флагом `--catalog URL`. Для более старых версий
@@ -153,3 +153,10 @@ Scoped `/5` points и public imports передают исходные report re
 Feature сохраняет прежние embedded review contracts; старые Runs не переписываются.
 Новые public exports используют folder `/3`; поддержка поиска каталога со старой
 версии CLI не означает поддержку каждого нового пакета. Сверяйте его требования.
+
+В [v1.58.0](https://github.com/StenHigh/prifly-aif-workflows/releases/tag/v1.58.0)
+Classic и Profiled выходят в версии **3.2.0**, Fix — **3.0.0**.
+Они требуют Pri-Fly **0.13.90** и явную установку `composition-contracts@1.2.0`.
+Отдельный запуск эпика Classic требует **0.13.96** и Codex App.
+Все восемь записей закрепляют v1.58.0 и коммит `80ddab3`.
+Остальные пять пакетов сохраняют версии. [Руководство выпуска](https://github.com/StenHigh/prifly-aif-workflows/blob/v1.58.0/docs/releases/v1.58.0.md)

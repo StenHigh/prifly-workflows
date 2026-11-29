@@ -7,12 +7,12 @@ categories:
 workflows:
   aif-classic:
     title: AI Factory classic development workflow
-    description: Canonical delivery with scoped verify/review points, public exports and original report refs. Requires Pri-Fly 0.13.86 and explicit composition-contracts 1.2.0 installation from the source checkout.
+    description: Canonical delivery with configurable task description length. Requires Pri-Fly 0.13.90 and explicit composition-contracts 1.2.0 installation. The optional epic-classic project launch requires Pri-Fly 0.13.96 and Codex App.
     category: software-delivery
     repository: https://github.com/StenHigh/prifly-aif-workflows.git
     path: aif-classic
-    ref: v1.57.0
-    commit: ee76702dec0d8e0958ef068ef58074ecf2db37e9
+    ref: v1.58.0
+    commit: 80ddab325bc4ad6a46a372f703f52dbe2b76406b
     tags: [ai-factory, codex-cli, codex-app, claude-code]
   aif-fanout:
     title: AI Factory fan-out plan refinement
@@ -20,26 +20,26 @@ workflows:
     category: software-delivery
     repository: https://github.com/StenHigh/prifly-aif-workflows.git
     path: aif-fanout
-    ref: v1.55.0
-    commit: 42e60de8617e1ae6f38b77b0a3e008b538ad664b
+    ref: v1.58.0
+    commit: 80ddab325bc4ad6a46a372f703f52dbe2b76406b
     tags: [ai-factory, codex-cli, codex-app, claude-code]
   aif-profiled:
     title: AI Factory profiled development workflow
-    description: Profiled canonical delivery with scoped points and original report refs. Requires Pri-Fly 0.13.86 and explicit composition-contracts 1.2.0 installation from the source checkout.
+    description: Profiled canonical delivery with configurable task description length, scoped points and original report refs. Requires Pri-Fly 0.13.90 and explicit composition-contracts 1.2.0 installation.
     category: software-delivery
     repository: https://github.com/StenHigh/prifly-aif-workflows.git
     path: aif-profiled
-    ref: v1.57.0
-    commit: ee76702dec0d8e0958ef068ef58074ecf2db37e9
+    ref: v1.58.0
+    commit: 80ddab325bc4ad6a46a372f703f52dbe2b76406b
     tags: [ai-factory, codex-cli, codex-app, claude-code, model-profile]
   aif-fix:
     title: AI Factory bug fix workflow
-    description: Regression-first bug delivery with scoped measurement points and original report refs. Requires Pri-Fly 0.13.86 and explicit composition-contracts 1.2.0 installation from the source checkout.
+    description: Regression-first bug delivery with configurable task description length, scoped measurements and original report refs. Requires Pri-Fly 0.13.90 and explicit composition-contracts 1.2.0 installation.
     category: software-delivery
     repository: https://github.com/StenHigh/prifly-aif-workflows.git
     path: aif-fix
-    ref: v1.57.0
-    commit: ee76702dec0d8e0958ef068ef58074ecf2db37e9
+    ref: v1.58.0
+    commit: 80ddab325bc4ad6a46a372f703f52dbe2b76406b
     tags: [ai-factory, bug-fix, codex-cli, codex-app, claude-code]
 
   aif-review-evidence:
@@ -48,8 +48,8 @@ workflows:
     category: software-delivery
     repository: https://github.com/StenHigh/prifly-aif-workflows.git
     path: aif-review-evidence
-    ref: v1.55.0
-    commit: 42e60de8617e1ae6f38b77b0a3e008b538ad664b
+    ref: v1.58.0
+    commit: 80ddab325bc4ad6a46a372f703f52dbe2b76406b
     tags: [ai-factory, review, codex-cli, codex-app, claude-code]
 
   aif-ui-ux:
@@ -58,8 +58,8 @@ workflows:
     category: software-delivery
     repository: https://github.com/StenHigh/prifly-aif-workflows.git
     path: aif-ui-ux
-    ref: v1.57.0
-    commit: ee76702dec0d8e0958ef068ef58074ecf2db37e9
+    ref: v1.58.0
+    commit: 80ddab325bc4ad6a46a372f703f52dbe2b76406b
     tags: [ai-factory, ui-ux, codex-cli, codex-app, claude-code]
 
   aif-feature:
@@ -68,8 +68,8 @@ workflows:
     category: software-delivery
     repository: https://github.com/StenHigh/prifly-aif-workflows.git
     path: aif-feature
-    ref: v1.57.0
-    commit: ee76702dec0d8e0958ef068ef58074ecf2db37e9
+    ref: v1.58.0
+    commit: 80ddab325bc4ad6a46a372f703f52dbe2b76406b
     tags: [ai-factory, feature, codex-cli, codex-app, claude-code]
 
   openclaw-test-audit:
@@ -78,6 +78,6 @@ workflows:
     category: software-delivery
     repository: https://github.com/StenHigh/prifly-aif-workflows.git
     path: openclaw-test-audit
-    ref: v1.55.0
-    commit: 42e60de8617e1ae6f38b77b0a3e008b538ad664b
+    ref: v1.58.0
+    commit: 80ddab325bc4ad6a46a372f703f52dbe2b76406b
     tags: [openclaw, test-audit, testing, review, codex-cli, codex-app, claude-code]
