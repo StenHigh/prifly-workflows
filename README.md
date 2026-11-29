@@ -39,12 +39,12 @@ prifly project workflows search                 # весь каталог
 prifly project workflows search review          # подстрока по имени, описанию и tags
 prifly project workflows search --category software-delivery
 prifly project workflows add aif-classic        # запись → .prifly/workflows/aif-classic
-prifly project workflows add aif-fix            # конкретный баг; 3.0.0 требует Core >= 0.13.90 и общие схемы
+prifly project workflows add aif-fix            # конкретный баг; 3.1.0 требует Core >= 0.13.90 и общие схемы
 prifly project workflows add aif-review-evidence # приёмка готового кода; >= 0.13.76
-prifly project workflows add aif-ui-ux           # UI/UX; 2.0.0 требует Core >= 0.13.86 и общие схемы
+prifly project workflows add aif-ui-ux           # UI/UX; 2.1.0 требует Core >= 0.13.86 и общие схемы
 prifly project workflows add aif-feature         # небольшая новая фича; >= 0.13.77
 prifly project workflows add openclaw-test-audit # аудит тестов; без AI Factory skills
-prifly project workflows update aif-classic --ref v1.58.0
+prifly project workflows update aif-classic --ref v1.59.0
 ```
 
 Другой каталог указывается флагом `--catalog URL`. Для более старых версий
@@ -160,3 +160,11 @@ Classic и Profiled выходят в версии **3.2.0**, Fix — **3.0.0**.
 Отдельный запуск эпика Classic требует **0.13.96** и Codex App.
 Все восемь записей закрепляют v1.58.0 и коммит `80ddab3`.
 Остальные пять пакетов сохраняют версии. [Руководство выпуска](https://github.com/StenHigh/prifly-aif-workflows/blob/v1.58.0/docs/releases/v1.58.0.md)
+
+В [v1.59.0](https://github.com/StenHigh/prifly-aif-workflows/releases/tag/v1.59.0)
+Classic и Profiled выходят в версиях **3.3.0**, Fix — **3.1.0**.
+Для них нужны Pri-Fly **0.13.90** и явная установка `composition-contracts@1.3.0`.
+UI/UX **2.1.0** использует закреплённые версии схем из той же установки.
+Epic **1.2.0** и W6 **3.1.0** подключаются отдельно.
+Все восемь записей закрепляют `v1.59.0` и коммит `c6a9724`.
+[Версии и команды установки](https://github.com/StenHigh/prifly-aif-workflows/blob/v1.59.0/docs/releases/v1.59.0.md)
