@@ -39,13 +39,14 @@ prifly project workflows search                 # весь каталог
 prifly project workflows search review          # подстрока по имени, описанию и tags
 prifly project workflows search --category software-delivery
 prifly project workflows add aif-classic        # запись → .prifly/workflows/aif-classic
-prifly project workflows add aif-fix            # конкретный баг; 3.1.0 требует Core >= 0.13.90 и общие схемы
-prifly project workflows add aif-review-evidence # приёмка готового кода; >= 0.13.76
-prifly project workflows add aif-ui-ux           # UI/UX; 2.1.0 требует Core >= 0.13.86 и общие схемы
-prifly project workflows add aif-feature         # небольшая новая фича; >= 0.13.77
+prifly project workflows add aif-fix            # конкретный баг
+prifly project workflows add aif-review-evidence # приёмка готового кода
+prifly project workflows add aif-ui-ux           # отдельная проверка UI/UX
+prifly project workflows add aif-feature         # небольшая новая фича
 prifly project workflows add openclaw-test-audit # аудит тестов; без AI Factory skills
-prifly project workflows update aif-classic --ref v1.59.0
 ```
+
+Для текущих пакетов используйте Pri-Fly 0.13.98. Для Classic, Profiled, Fix и UI/UX установите общие схемы 2.0.0. [Руководство выпуска](https://github.com/StenHigh/prifly-aif-workflows/blob/v1.60.0/docs/releases/modern-workflow-contracts.md) содержит команды установки. Для существующего проекта следуйте [руководству перехода](https://github.com/StenHigh/prifly-aif-workflows/blob/v1.60.0/docs/upgrade-workflows.md).
 
 Другой каталог указывается флагом `--catalog URL`. Для более старых версий
 Pri-Fly `catalog.yaml` можно читать как обычный YAML и копировать папку из
@@ -168,3 +169,8 @@ UI/UX **2.1.0** использует закреплённые версии сх�
 Epic **1.2.0** и W6 **3.1.0** подключаются отдельно.
 Все восемь записей закрепляют `v1.59.0` и коммит `c6a9724`.
 [Версии и команды установки](https://github.com/StenHigh/prifly-aif-workflows/blob/v1.59.0/docs/releases/v1.59.0.md)
+
+В [v1.60.0](https://github.com/StenHigh/prifly-aif-workflows/releases/tag/v1.60.0) все восемь workflow используют формат папки `/3` и расширения `/5`.
+Classic и Profiled вышли в версиях **3.4.0**, Fix — **3.2.0**, UI/UX — **3.0.0**.
+Feature, Fanout, Review Evidence и OpenClaw Test Audit вышли в версиях **2.0.0**.
+Все записи закрепляют тег `v1.60.0` и коммит `8f929e3`.
