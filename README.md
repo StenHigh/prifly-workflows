@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://github.com/StenHigh/prifly-workflows/commits/main"><img src="https://img.shields.io/github/last-commit/StenHigh/prifly-workflows?label=catalog%20updated&amp;color=1f6feb" alt="catalog updated"></a>
   <img src="https://img.shields.io/badge/schema-prifly--workflow--catalog%2F1-00ADD8" alt="prifly-workflow-catalog/1">
-  <img src="https://img.shields.io/badge/entries-8-4b5563" alt="8 entries">
+  <img src="https://img.shields.io/badge/entries-7-4b5563" alt="7 entries">
 </p>
 
 <p align="center">
@@ -46,7 +46,7 @@ prifly project workflows add aif-feature         # небольшая новая
 prifly project workflows add openclaw-test-audit # аудит тестов; без AI Factory skills
 ```
 
-Для текущих пакетов используйте Pri-Fly 0.13.98. Для Classic, Profiled, Fix и UI/UX установите общие схемы 2.0.0. [Руководство выпуска](https://github.com/StenHigh/prifly-aif-workflows/blob/v1.60.0/docs/releases/modern-workflow-contracts.md) содержит команды установки. Для существующего проекта следуйте [руководству перехода](https://github.com/StenHigh/prifly-aif-workflows/blob/v1.60.0/docs/upgrade-workflows.md).
+Для текущих пакетов используйте Pri-Fly 0.13.102. Для Classic, Fix и UI/UX установите общие схемы 2.0.0. [Установка v1.61.0](https://github.com/StenHigh/prifly-aif-workflows/blob/v1.61.0/docs/releases/v1.61.0.md) · [Обновление проекта](https://github.com/StenHigh/prifly-aif-workflows/blob/v1.61.0/docs/upgrade-workflows.md).
 
 Другой каталог указывается флагом `--catalog URL`. Для более старых версий
 Pri-Fly `catalog.yaml` можно читать как обычный YAML и копировать папку из
@@ -104,7 +104,6 @@ workflows:
 |---|---|---|
 | `aif-classic` | software-delivery | `aif-classic` в [`StenHigh/prifly-aif-workflows`](https://github.com/StenHigh/prifly-aif-workflows) |
 | `aif-fanout` | software-delivery | `aif-fanout` в [`StenHigh/prifly-aif-workflows`](https://github.com/StenHigh/prifly-aif-workflows) |
-| `aif-profiled` | software-delivery | `aif-profiled` в [`StenHigh/prifly-aif-workflows`](https://github.com/StenHigh/prifly-aif-workflows) |
 | `aif-fix` | software-delivery | `aif-fix` в [`StenHigh/prifly-aif-workflows`](https://github.com/StenHigh/prifly-aif-workflows) |
 | `aif-review-evidence` | software-delivery | `aif-review-evidence` в [`StenHigh/prifly-aif-workflows`](https://github.com/StenHigh/prifly-aif-workflows) |
 | `aif-ui-ux` | software-delivery | `aif-ui-ux` в [`StenHigh/prifly-aif-workflows`](https://github.com/StenHigh/prifly-aif-workflows) |
@@ -174,3 +173,7 @@ Epic **1.2.0** и W6 **3.1.0** подключаются отдельно.
 Classic и Profiled вышли в версиях **3.4.0**, Fix — **3.2.0**, UI/UX — **3.0.0**.
 Feature, Fanout, Review Evidence и OpenClaw Test Audit вышли в версиях **2.0.0**.
 Все записи закрепляют тег `v1.60.0` и коммит `8f929e3`.
+
+В v1.61.0 каталог предлагает семь workflow. Полный цикл разработки выполняет `aif-classic@3.6.0`.
+Все семь записей закрепляют тег `v1.61.0` и коммит `33016e5`.
+Для установленного `aif-profiled` сохраните исходный launch. Архивная версия 3.4.0 доступна по тегу v1.60.0. [Руководство по переходу](https://github.com/StenHigh/prifly-aif-workflows/blob/v1.61.0/docs/releases/v1.61.0.md#переход-с-aif-profiled).
