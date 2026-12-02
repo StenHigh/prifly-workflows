@@ -47,7 +47,7 @@ prifly project workflows add openclaw-test-audit # аудит тестов; бе
 prifly project workflows add matt-ready-ticket # работа по одному существующему тикету
 ```
 
-Для текущих пакетов используйте Pri-Fly 0.13.102. Для Classic, Fix и UI/UX установите общие схемы 2.0.0. [Установка v1.61.0](https://github.com/StenHigh/prifly-aif-workflows/blob/v1.61.0/docs/releases/v1.61.0.md) · [Обновление проекта](https://github.com/StenHigh/prifly-aif-workflows/blob/v1.61.0/docs/upgrade-workflows.md).
+Семь workflow из набора AI Factory v1.62.0 проверены на Pri-Fly 0.13.106. Для `aif-classic@3.8.1` требуется Pri-Fly 0.13.103 или новее. Для Classic, Fix и UI/UX установите общие схемы 2.0.0. [Установка v1.62.0](https://github.com/StenHigh/prifly-aif-workflows/blob/v1.62.0/docs/releases/v1.62.0.md) · [Обновление проекта](https://github.com/StenHigh/prifly-aif-workflows/blob/v1.62.0/docs/upgrade-workflows.md)
 
 Другой каталог указывается флагом `--catalog URL`. Для более старых версий
 Pri-Fly `catalog.yaml` можно читать как обычный YAML и копировать папку из
@@ -181,3 +181,5 @@ Feature, Fanout, Review Evidence и OpenClaw Test Audit вышли в верси
 Выпуск v1.61.0 включает семь workflow из prifly-aif-workflows. Полный цикл разработки выполняет `aif-classic@3.6.0`.
 Все семь записей закрепляют тег `v1.61.0` и коммит `33016e5`.
 Для установленного `aif-profiled` сохраните исходный launch. Архивная версия 3.4.0 доступна по тегу v1.60.0. [Руководство по переходу](https://github.com/StenHigh/prifly-aif-workflows/blob/v1.61.0/docs/releases/v1.61.0.md#переход-с-aif-profiled).
+
+В [v1.62.0](https://github.com/StenHigh/prifly-aif-workflows/releases/tag/v1.62.0) обычный `aif-classic@3.8.1` запрашивает отдельное согласие на ревью каждого нового исправления в исходном Run. Повторная доставка ответа сохраняет одно ревью. Семь записей набора закрепляют тег и полный SHA выпуска в `catalog.yaml`.
