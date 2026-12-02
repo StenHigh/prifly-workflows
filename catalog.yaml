@@ -72,3 +72,13 @@ workflows:
     ref: v1.61.0
     commit: 33016e51adcae7a122a049ceb0d9257ef07b20a1
     tags: [openclaw, test-audit, testing, review, codex-cli, codex-app, claude-code]
+
+  matt-ready-ticket:
+    title: Matt's ready ticket
+    description: Version 0.2.0. Work one existing ticket with the implement, tdd and code-review skills, or review an existing candidate.
+    category: software-delivery
+    repository: https://github.com/StenHigh/prifly-mattpocock-workflows.git
+    path: matt-ready-ticket
+    ref: v0.2.0
+    commit: 4f09e51afcfac6abf1cccc968beaabab5cca84e5
+    tags: [engineering, tdd, code-review, matt-pocock]

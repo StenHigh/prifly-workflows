@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://github.com/StenHigh/prifly-workflows/commits/main"><img src="https://img.shields.io/github/last-commit/StenHigh/prifly-workflows?label=catalog%20updated&amp;color=1f6feb" alt="catalog updated"></a>
   <img src="https://img.shields.io/badge/schema-prifly--workflow--catalog%2F1-00ADD8" alt="prifly-workflow-catalog/1">
-  <img src="https://img.shields.io/badge/entries-7-4b5563" alt="7 entries">
+  <img src="https://img.shields.io/badge/entries-8-4b5563" alt="8 entries">
 </p>
 
 <p align="center">
@@ -44,6 +44,7 @@ prifly project workflows add aif-review-evidence # приёмка готовог
 prifly project workflows add aif-ui-ux           # отдельная проверка UI/UX
 prifly project workflows add aif-feature         # небольшая новая фича
 prifly project workflows add openclaw-test-audit # аудит тестов; без AI Factory skills
+prifly project workflows add matt-ready-ticket # работа по одному существующему тикету
 ```
 
 Для текущих пакетов используйте Pri-Fly 0.13.102. Для Classic, Fix и UI/UX установите общие схемы 2.0.0. [Установка v1.61.0](https://github.com/StenHigh/prifly-aif-workflows/blob/v1.61.0/docs/releases/v1.61.0.md) · [Обновление проекта](https://github.com/StenHigh/prifly-aif-workflows/blob/v1.61.0/docs/upgrade-workflows.md).
@@ -109,6 +110,9 @@ workflows:
 | `aif-ui-ux` | software-delivery | `aif-ui-ux` в [`StenHigh/prifly-aif-workflows`](https://github.com/StenHigh/prifly-aif-workflows) |
 | `aif-feature` | software-delivery | `aif-feature` в [`StenHigh/prifly-aif-workflows`](https://github.com/StenHigh/prifly-aif-workflows) |
 | `openclaw-test-audit` | software-delivery | `openclaw-test-audit` в [`StenHigh/prifly-aif-workflows`](https://github.com/StenHigh/prifly-aif-workflows) |
+| `matt-ready-ticket` | software-delivery | `matt-ready-ticket` в [`StenHigh/prifly-mattpocock-workflows`](https://github.com/StenHigh/prifly-mattpocock-workflows/tree/v0.2.0/matt-ready-ticket) |
+
+Для `matt-ready-ticket` установите навыки `implement`, `tdd` и `code-review` в хост агента. Для внешнего трекера выполните настройку навыков Мэтта. Текст тикета или Markdown можно передать напрямую. [Установка и запуск](https://github.com/StenHigh/prifly-mattpocock-workflows/blob/v0.2.0/matt-ready-ticket/README.md)
 
 Пакеты `aif-*` требуют skills AI Factory в host root проекта; их совместимость
 с опубликованным AI Factory package отслеживается в backlog репозитория
@@ -174,6 +178,6 @@ Classic и Profiled вышли в версиях **3.4.0**, Fix — **3.2.0**, U
 Feature, Fanout, Review Evidence и OpenClaw Test Audit вышли в версиях **2.0.0**.
 Все записи закрепляют тег `v1.60.0` и коммит `8f929e3`.
 
-В v1.61.0 каталог предлагает семь workflow. Полный цикл разработки выполняет `aif-classic@3.6.0`.
+Выпуск v1.61.0 включает семь workflow из prifly-aif-workflows. Полный цикл разработки выполняет `aif-classic@3.6.0`.
 Все семь записей закрепляют тег `v1.61.0` и коммит `33016e5`.
 Для установленного `aif-profiled` сохраните исходный launch. Архивная версия 3.4.0 доступна по тегу v1.60.0. [Руководство по переходу](https://github.com/StenHigh/prifly-aif-workflows/blob/v1.61.0/docs/releases/v1.61.0.md#переход-с-aif-profiled).
